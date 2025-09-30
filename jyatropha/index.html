@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jatropha Plant / रतनज्योत - Complete Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+   :root {
+      --accent-color: #cddc39; /* yellow-green */
+      --background-color: #f7fff0; /* light yellow-green */
+      --text-color: #333;
+      --heading-color: #689f38; /* dark yellow-green */
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    .slider {
+      width: 90%;
+      max-width: 700px;
+      height: 400px;
+      position: relative;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #aed581; /* yellow-green */
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .slides {
+      width: 400%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide {
+      width: 25%;
+      flex-shrink: 0;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    .navigation-manual {
+      position: absolute;
+      width: 100%;
+      bottom: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      z-index: 10;
+    }
+
+    .manual-btn {
+      width: 12px;
+      height: 12px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .manual-btn:hover {
+      background: #fff;
+    }
+
+    #radio1:checked ~ .slides { transform: translateX(0); }
+    #radio2:checked ~ .slides { transform: translateX(-25%); }
+    #radio3:checked ~ .slides { transform: translateX(-50%); }
+    #radio4:checked ~ .slides { transform: translateX(-75%); }
+
+    #radio1:checked ~ .navigation-manual .manual-btn:nth-child(1),
+    #radio2:checked ~ .navigation-manual .manual-btn:nth-child(2),
+    #radio3:checked ~ .navigation-manual .manual-btn:nth-child(3),
+    #radio4:checked ~ .navigation-manual .manual-btn:nth-child(4) {
+      background: #fff;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Merriweather', serif;
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: 0.05em;
+    }
+
+    header {
+      background: linear-gradient(to right, #dce775, #f0f8e0, #9ccc65);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.3rem;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(205, 220, 57, 0.3);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: transform 0.5s ease, opacity 0.6s ease;
+    }
+
+    section.slide-in-left {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    h2 {
+      border-bottom: 3px solid var(--accent-color);
+      padding-bottom: 0.3rem;
+      margin-bottom: 1.2rem;
+    }
+
+    ul {
+      list-style-type: disc;
+      margin-left: 1.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+
+    .gallery img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(205, 220, 57, 0.3);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(205, 220, 57, 0.5);
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .slider {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+    <h1>Jatropha |रतनज्योत</h1>
+    <div class="slider">
+      <input type="radio" name="radio-btn" id="radio1" checked>
+      <input type="radio" name="radio-btn" id="radio2">
+      <input type="radio" name="radio-btn" id="radio3">
+      <input type="radio" name="radio-btn" id="radio4">
+      <div class="slides">
+        <div class="slide"><img src="https://cdn.mos.cms.futurecdn.net/23fsPnwbHWHozddVVigwvd.jpg" alt="Jatropha Plant"></div>
+        <div class="slide"><img src="https://cdn.pixabay.com/photo/2022/07/24/06/24/jatropha-panduriflora-7341084_1280.jpg" alt="Jatropha Curcas"></div>
+        <div class="slide"><img src="https://bs.plantnet.org/image/o/9b9fec39f5d6ef5fe988cbb7669b3e446db04fdc" alt="Jatropha Fruits"></div>
+        <div class="slide"><img src="https://www.naturenursery.in/wp-content/uploads/2020/03/Jatropha2-1024x1024.jpg" alt="Jatropha Leaves"></div>
+      </div>
+      <div class="navigation-manual">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>About Jatropha / रतनज्योत</h2>
+      <dl>
+        <dt>Scientific Name:</dt><dd><em>Jatropha curcas</em></dd>
+        <dt>Family:</dt><dd>Euphorbiaceae</dd>
+        <dt>Height:</dt><dd>Up to 5 meters</dd>
+        <dt>Native Region:</dt><dd>Central America, now widespread in tropics</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>Introduction / परिचय</h2>
+      <p>Jatropha (<em>Jatropha curcas</em>) is a hardy shrub or small tree known for its oil-rich seeds, widely studied for biofuel production.</p><hr>
+      <p>जात्रोफा (<em>Jatropha curcas</em>) हे एक झुडूप किंवा लहान झाड आहे ज्याचे बिया तेलयुक्त असतात आणि जैवइंधन निर्मितीसाठी खूप महत्त्वाच्या मानल्या जातात.</p>
+    </section>
+    <section>
+      <h2>Botanical Characteristics / वनस्पतीशास्त्रीय वैशिष्ट्ये</h2>
+      <ul>
+        <li>Family: Euphorbiaceae</li>
+        <li>Type: Shrub or small tree</li>
+        <li>Leaves: Large, lobed, green</li>
+        <li>Flowers: Small, yellowish-green</li>
+        <li>Fruit: Capsule with 3 seeds</li>
+      </ul><hr>
+      <ul>
+        <li>कुटुंब: युफोर्बिएसी</li>
+        <li>प्रकार: झुडूप किंवा लहान वृक्ष</li>
+        <li>पाने: मोठी, खंडित, हिरवी</li>
+        <li>फुले: लहान, पिवळसर-हिरवी</li>
+        <li>फळे: तीन बिया असलेली शेंग</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Growth and Lifespan / वाढ आणि आयुष्य</h2>
+      <p>Jatropha grows well in arid and semi-arid regions. It is drought-resistant and has a life span of about 40–50 years with proper care.</p><hr>
+      <p>जात्रोफा कोरड्या आणि अर्ध-कोरड्या भागात चांगली वाढते. ती दुष्काळप्रतिकारक आहे आणि योग्य काळजी घेतल्यास ४०–५० वर्षे जगू शकते.</p>
+    </section>
+    <section>
+      <h2>Leaves / पाने</h2>
+      <ul>
+        <li>Broad, 3–5 lobed leaves</li>
+        <li>Alternate arrangement</li>
+        <li>Green, soft texture</li>
+      </ul><hr>
+      <ul>
+        <li>रुंद, ३–५ खंडांची पाने</li>
+        <li>वैकल्पिक मांडणी</li>
+        <li>हिरवी व मृदू</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Flowers / फुले</h2>
+      <ul>
+        <li>Unisexual or bisexual</li>
+        <li>Small, yellow-green</li>
+        <li>Occurs in cymes</li>
+      </ul><hr>
+      <ul>
+        <li>एकलिंगी किंवा उभयलिंगी</li>
+        <li>लहान, पिवळसर-हिरवी</li>
+        <li>गुल्मात आढळतात</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Uses and Importance / उपयोग आणि महत्त्व</h2>
+      <p>Jatropha seeds are used to produce biodiesel. Its oil is non-edible and used in soaps, candles, and lubricants. The plant also acts as a fence crop.</p><hr>
+      <p>जात्रोफाच्या बियांपासून जैवइंधन बनवले जाते. त्याचे तेल न खाण्यायोग्य असून साबण, मेणबत्त्या, वंगण इत्यादींसाठी वापरले जाते. ते कुंपणासाठीही उपयुक्त आहे.</p>
+    </section>
+    <section>
+      <h2>Photo Gallery / छायाचित्रे</h2>
+      <div class="gallery">
+        <img src="https://assets-news.housing.com/news/wp-content/uploads/2022/10/10011212/Jatropha-2.png" alt="Jatropha Plant" loading="lazy" />
+        <img src="https://www.engineerlive.com/sites/engineerlive/files/Jatropha%20fruits.JPG" alt="Jatropha Plantation" loading="lazy" />
+        <img src="https://mygreenleaf.ae/wp-content/uploads/2024/01/Jatropha-plant-with-flowers.jpg" alt="Jatropha Close-Up" loading="lazy" />
+        <img src="https://www.plantshop.me/media/product/Spicy_Jatropha-Plantshop_me.jpg" alt="Jatropha Seedlings" loading="lazy" />
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const sections = document.querySelectorAll('section');
+    function checkSlide() {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) {
+          section.classList.add('slide-in-left');
+        }
+      });
+    }
+    window.addEventListener('scroll', checkSlide);
+    window.addEventListener('load', checkSlide);
+    let currentSlide = 1;
+    const totalSlides = 4;
+    const slideInterval = 3000;
+    function autoSlide() {
+      setInterval(() => {
+        currentSlide = (currentSlide % totalSlides) + 1;
+        document.getElementById(`radio${currentSlide}`).checked = true;
+      }, slideInterval);
+    }
+    window.addEventListener('load', autoSlide);
+  </script>
+</body>
+</html>
